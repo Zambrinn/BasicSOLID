@@ -8,8 +8,8 @@ public class Main {
         OrderPrinter printer = new OrderPrinter();
         OrderRepository orderRepository = new OrderRepository();
  
-        Product pizza = new Product("Pizza", new BigDecimal("39.90"), List.of("Massa", "Queijo"));
-        Order order = new Order("Pizza Thiago", java.util.UUID.randomUUID(), List.of(pizza));
+        Product pizza = new Product("Celular Iphone 17", new BigDecimal("6999.90"), List.of("Celular", "Carregador", "Fone"));
+        Order order = new Order("Telefone Thiago", java.util.UUID.randomUUID(), List.of(pizza));
 
         orderRepository.saveOrder(order);
         printer.print(order);
